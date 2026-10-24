@@ -1,0 +1,3 @@
+
+We are looking into w+ opertion
+ It means writing and then readfing
